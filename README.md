@@ -1,5 +1,10 @@
 # NLP-Sentiment-Classification-Pipeline
 ---
+## Live Demo & Deployment
+
+This project is deployed on **Hugging Face Spaces** using **Gradio** for a real-time user interface. You can test the model's performance directly without any local installation.
+
+### [Live Demo](https://huggingface.co/spaces/Arus152/NLP-Sentiment-Classification-Pipeline)
 
 ## Project Overview
 **NLP-Sentiment-Classification-Pipeline** is a comprehensive Natural Language Processing (NLP) system designed to classify Vietnamese text into three emotional categories: **Positive, Negative, and Neutral**.
@@ -16,8 +21,8 @@ The system is built on modern technical standards to ensure both performance and
 * **Deep Learning Engineering:** Optimized hardware resources using **Mixed Precision Training (fp16)**, **Gradient Accumulation**, and **Cosine Annealing Scheduler**.
 * **Deployment:** Implemented a real-time inference interface via **Gradio** for instant testing and feedback.
 
-## Experimental Results (Quality Assurance Focus)
-With a career focus on **Intern Test/QA** roles, this project emphasizes error analysis and model specificity evaluated on the **ViCTSD** dataset:
+## Experimental Results
+With a strong focus on ** Quality Assurance and Error Analysis **, this project emphasizes error analysis and model specificity evaluated on the **ViCTSD** dataset:
 
 ### General Performance Metrics:
 * **Overall Accuracy:** 76.75%
@@ -44,11 +49,6 @@ The project is designed with a vision for integration into real-world systems:
 ├── run_*.py                 # Automated workflow execution scripts
 └── README.md                # Project documentation and reports
 ```
-## Live Demo & Deployment
-
-This project is deployed on **Hugging Face Spaces** using **Gradio** for a real-time user interface. You can test the model's performance directly without any local installation.
-
-### [Live Demo](https://huggingface.co/spaces/Arus152/NLP-Sentiment-Classification-Pipeline)
 
 ### Deployment Technical Stack:
 * **Host:** Hugging Face Spaces (CPU Basic).
